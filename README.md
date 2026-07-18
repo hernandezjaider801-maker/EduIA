@@ -1,1 +1,1 @@
-# EduIA
+# eduia
